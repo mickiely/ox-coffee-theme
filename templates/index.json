@@ -1,0 +1,21 @@
+{
+  "sections": {
+    "hero": {
+      "type": "hero-card",
+      "settings": {}
+    },
+    "featured": {
+      "type": "featured-collection-grid",
+      "settings": {}
+    },
+    "story": {
+      "type": "rich-text",
+      "settings": {}
+    }
+  },
+  "order": [
+    "hero",
+    "featured",
+    "story"
+  ]
+}

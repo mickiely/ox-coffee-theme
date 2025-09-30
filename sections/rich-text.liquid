@@ -1,0 +1,15 @@
+<section class="container" style="padding:4vh 0">
+  <div class="hero-card">
+    {{ section.settings.content }}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Rich text",
+  "settings": [
+    { "type": "richtext", "id": "content", "label": "Content", "default": "<p>Tell your brand story here — origin, approach, roasting style.</p>" }
+  ],
+  "presets": [{ "name": "Rich text" }]
+}
+{% endschema %}

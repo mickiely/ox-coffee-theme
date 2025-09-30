@@ -1,0 +1,5 @@
+# Ignore local-only folders if you add them later
+node_modules
+dist
+.vscode
+README.md

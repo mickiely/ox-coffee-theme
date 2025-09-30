@@ -1,0 +1,7 @@
+# Node/build artifacts (if you add a bundler later)
+node_modules/
+dist/
+.vscode/
+*.map
+*.zip
+.DS_Store
